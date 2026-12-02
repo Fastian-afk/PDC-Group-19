@@ -1,0 +1,2 @@
+Primary threads: 4
+Evidence origin: Group 19 HP laptop benchmark run

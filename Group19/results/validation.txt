@@ -1,0 +1,3 @@
+Release suite passed 3,809 invocations with teams of 1/2/4/8.
+ASan + UBSan passed 612 invocations. Leak detection was enabled.
+TSan did not run on the HP host because GCC 9 could not link libtsan_preinit.o.

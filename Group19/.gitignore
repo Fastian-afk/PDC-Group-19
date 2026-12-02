@@ -1,0 +1,13 @@
+/src/gcolor
+/src/gcolor-*
+/src/colpack_driver
+/src/gen_graphs
+/third_party/ColPack/
+/third_party/build/
+/third_party/install/
+/data/generated/
+/data/real/
+/results/local/
+/results/local*/
+/results/audit/
+__pycache__/
